@@ -2,7 +2,7 @@
 
 # Hi, I'm Leo (Lưu Khoa Học)
 
-I lead the frontend of an ERP platform at **VPPOS** in Ho Chi Minh City. In my own time I build tools for people who work with coding agents.
+I lead the frontend of an ERP platform at **VPPOS** in Ho Chi Minh City. In my own time I build open-source tools for people who work with coding agents.
 
 **[Email me](mailto:luukhoahoc.work@gmail.com)** · [Portfolio](https://luukhoahoc.dev) · [CV](https://luukhoahoc.dev/cv/) · [LinkedIn](https://www.linkedin.com/in/luukhoahoc/)
 
