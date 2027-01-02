@@ -2,7 +2,7 @@
 
 # Hi, I'm Leo (Lưu Khoa Học)
 
-I lead the frontend of an ERP platform at **VPPOS** in Ho Chi Minh City. In my own time I build open-source tools for people who work with coding agents.
+I lead the frontend of an ERP platform at **VPPOS** in Ho Chi Minh City. In my own time I build tools for people who work with coding agents.
 
 **[Email me](mailto:luukhoahoc.work@gmail.com)** · [Portfolio](https://luukhoahoc.dev) · [CV](https://luukhoahoc.dev/cv/) · [LinkedIn](https://www.linkedin.com/in/luukhoahoc/)
 
@@ -10,6 +10,7 @@ I lead the frontend of an ERP platform at **VPPOS** in Ho Chi Minh City. In my o
 
 | | Project | What it does | Get it |
 | --- | --- | --- | --- |
+| <img src="assets/logos/browser-hub.svg" width="56" alt=""> | [**Browser Hub**](https://github.com/LuuKhoaHoc/browser-hub) | Point at an element on your live page, and your coding agent fixes it and measures it again | [Install guide](https://github.com/LuuKhoaHoc/browser-hub#install) |
 | <img src="assets/logos/seamdeck.svg" width="56" alt=""> | [**seamdeck**](https://github.com/LuuKhoaHoc/seamdeck) | Shows what a branch changed and which checks are missing before you merge | `npm i -g seamdeck` |
 | <img src="assets/logos/batchx.svg" width="56" alt=""> | [**batchx**](https://github.com/LuuKhoaHoc/batchx) | Lets a coding agent edit many files in one request, checked before anything is written | `cargo install batchx` |
 | <img src="assets/logos/sdich.svg" width="56" alt=""> | [**sdich**](https://github.com/LuuKhoaHoc/sdich) | Translates the text you select, next to your pointer | [Install guide](https://github.com/LuuKhoaHoc/sdich#install) |
